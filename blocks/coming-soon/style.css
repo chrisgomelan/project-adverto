@@ -1,0 +1,348 @@
+.adverto-coming-soon,
+.wp-block-adverto-coming-soon.alignfull {
+    position: relative !important;
+    background: var(--wp--preset--color--dark);
+    /* Extremely dark navy */
+    color: #FFFFFF !important;
+    padding: 120px 20px 80px 20px !important;
+    min-height: auto !important;
+    /* Adjust for header height */
+    margin: 0 !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+
+}
+
+/* Animated Canvas Background */
+.adverto-coming-soon__canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Premium Glow Mesh Overlay */
+.adverto-coming-soon__mesh-overlay {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        radial-gradient(at 100% 0%, rgba(62, 55, 242, 0.25) 0px, transparent 50%),
+        radial-gradient(at 0% 100%, rgba(62, 55, 242, 0.15) 0px, transparent 50%);
+    background-size: 100% 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.adverto-coming-soon__content {
+    position: relative;
+    z-index: 2;
+    max-width: 1480px !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+}
+
+.adverto-coming-soon__title {
+    font-size: 64px !important;
+    font-weight: 700 !important;
+    margin-bottom: 24px !important;
+    line-height: 1.1 !important;
+    font-family: 'Poppins', sans-serif !important;
+    color: #FFFFFF !important;
+}
+
+.adverto-coming-soon__description {
+    font-size: 24px !important;
+    font-weight: 400 !important;
+    line-height: 1.5 !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+    margin-bottom: 60px !important;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.adverto-coming-soon__timer {
+    margin-bottom: 80px !important;
+    width: 100%;
+}
+
+/* Timer Unit Styling (White Circles) */
+.sl-flex-container {
+    display: flex !important;
+    justify-content: center !important;
+    gap: 20px !important;
+    flex-wrap: wrap !important;
+}
+
+.sl-unit {
+    width: 200px !important;
+    height: 200px !important;
+    background-color: #FFFFFF !important;
+    color: #111827 !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    /* Removed large padding to prevent stretching */
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4) !important;
+}
+
+.sl-unit h2 {
+    font-size: 64px !important;
+    font-weight: 700 !important;
+    margin: 0 !important;
+    line-height: 1 !important;
+    color: #111827 !important;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.sl-unit h3 {
+    font-family: 'Poppins', sans-serif !important;
+    margin: 5px 0 0 0 !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    text-transform: uppercase !important;
+    color: #111827 !important;
+}
+
+/* Hide separators if any */
+.sl-sep {
+    display: none !important;
+}
+
+.adverto-coming-soon__subscribe {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+}
+
+.adverto-coming-soon__subscribe-title {
+    font-size: 24px !important;
+    font-weight: 400 !important;
+    margin-bottom: 30px !important;
+    color: #FFFFFF !important;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.adverto-coming-soon__form {
+    display: flex !important;
+    justify-content: center !important;
+    max-width: 600px !important;
+    margin: 0 auto 50px !important;
+    width: 100% !important;
+    gap: 20px !important;
+    /* Flush input and button */
+}
+
+.adverto-coming-soon__input {
+    flex-grow: 1;
+    height: 56px !important;
+    padding: 0 25px !important;
+    border: none !important;
+    border-radius: 0 !important;
+    font-size: 16px !important;
+    outline: none !important;
+    background: #FFFFFF !important;
+    color: #111827 !important;
+    font-family: 'Poppins', sans-serif !important;
+    box-sizing: border-box !important;
+}
+
+/* placeholder color */
+.adverto-coming-soon__input::placeholder {
+    color: rgba(17, 24, 37, 0.5) !important;
+}
+
+.adverto-coming-soon__button-container {
+    margin: 0 !important;
+}
+
+.adverto-coming-soon__button {
+    height: 56px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 0 !important;
+    padding: 0 35px !important;
+    margin: 0 !important;
+    font-weight: 600 !important;
+    background-color: #3E37F2 !important;
+    color: #FFFFFF !important;
+    font-size: 16px !important;
+    border: none !important;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+    box-sizing: border-box !important;
+}
+
+.adverto-coming-soon__button:hover {
+    opacity: 0.9;
+}
+
+.adverto-coming-soon__socials {
+    display: flex !important;
+    justify-content: center !important;
+    gap: 20px !important;
+    margin-top: 40px !important;
+}
+
+.adverto-coming-soon__socials a {
+    width: 50px !important;
+    height: 50px !important;
+    background-color: #FFFFFF !important;
+    color: #020712 !important;
+    /* Matches background navy for icon */
+    border-radius: 12px !important;
+    /* Soft rounded corner square */
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 22px !important;
+    transition: all 0.3s ease !important;
+    text-decoration: none !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2) !important;
+}
+
+.adverto-coming-soon__socials a:hover {
+    background-color: #3E37F2 !important;
+    color: #FFFFFF !important;
+    transform: translateY(-5px) !important;
+    box-shadow: 0 8px 25px rgba(62, 55, 242, 0.4) !important;
+}
+
+/* Responsiveness Refinement */
+@media (max-width: 1024px) {
+    .adverto-coming-soon__title {
+        font-size: 56px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .adverto-coming-soon {
+        padding: 80px 20px 60px 20px !important;
+    }
+
+    .adverto-coming-soon__title {
+        font-size: 42px !important;
+        margin-bottom: 20px !important;
+    }
+
+    .adverto-coming-soon__description {
+        font-size: 20px !important;
+        margin-bottom: 40px !important;
+    }
+
+    .adverto-coming-soon__timer {
+        margin-bottom: 50px !important;
+    }
+
+    .sl-unit {
+        width: 140px !important;
+        height: 140px !important;
+    }
+
+    .sl-unit h2 {
+        font-size: 42px !important;
+    }
+
+    .sl-unit h3 {
+        font-size: 13px !important;
+    }
+
+    .sl-flex-container {
+        gap: 15px !important;
+    }
+
+    .adverto-coming-soon__form {
+        flex-direction: column !important;
+        gap: 12px !important;
+    }
+
+    .adverto-coming-soon__input,
+    .adverto-coming-soon__button {
+        width: 100% !important;
+        height: 52px !important;
+    }
+
+    .adverto-coming-soon__socials {
+        gap: 15px !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .sl-unit {
+        width: 120px !important;
+        height: 120px !important;
+    }
+
+    .sl-unit h2 {
+        font-size: 32px !important;
+    }
+
+    .sl-flex-container {
+        gap: 10px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .adverto-coming-soon {
+        padding: 60px 15px 40px 15px !important;
+    }
+
+    .adverto-coming-soon__title {
+        font-size: 32px !important;
+    }
+
+    .adverto-coming-soon__description {
+        font-size: 16px !important;
+    }
+
+    .sl-unit {
+        width: 130px !important;
+        /* Slightly larger but will wrap 2x2 */
+        height: 130px !important;
+    }
+
+    .sl-unit h2 {
+        font-size: 32px !important;
+    }
+
+    .sl-unit h3 {
+        font-size: 11px !important;
+    }
+
+    .adverto-coming-soon__subscribe-title {
+        font-size: 18px !important;
+    }
+
+    .adverto-coming-soon__socials a {
+        width: 45px !important;
+        height: 45px !important;
+        font-size: 18px !important;
+    }
+}
+
+@media (max-width: 360px) {
+    .sl-unit {
+        width: 110px !important;
+        height: 110px !important;
+    }
+
+    .sl-unit h2 {
+        font-size: 28px !important;
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "adverto/about-section-hero",
+    "version": "1.0.0",
+    "title": "About Section Hero",
+    "category": "theme",
+    "icon": "cover-image",
+    "description": "Full-width About Hero with an image background and centered content.",
+    "keywords": [
+        "hero",
+        "about",
+        "adverto"
+    ],
+    "textdomain": "child-adverto",
+    "attributes": {
+        "title": {
+            "type": "string",
+            "default": "Performance Advertising That Moves Brands Forward"
+        },
+        "description": {
+            "type": "string",
+            "default": "We combine strategy, creativity, and data intelligence to transform advertising into a scalable growth engine."
+        },
+        "primaryButtonText": {
+            "type": "string",
+            "default": "Work With Us"
+        },
+        "primaryButtonUrl": {
+            "type": "string",
+            "default": "#"
+        },
+        "secondaryButtonText": {
+            "type": "string",
+            "default": "Explore Our Services"
+        },
+        "secondaryButtonUrl": {
+            "type": "string",
+            "default": "#"
+        },
+        "imageUrl": {
+            "type": "string",
+            "default": "/wp-content/uploads/2026/03/business-people-having-discussion-meeting-scaled.webp"
+        },
+        "imageAlt": {
+            "type": "string",
+            "default": "Adverto Business Team Meeting"
+        }
+    },
+    "supports": {
+        "html": false,
+        "align": [
+            "full"
+        ],
+        "spacing": {
+            "margin": false,
+            "padding": false
+        }
+    },
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

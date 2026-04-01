@@ -1,0 +1,167 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "adverto/content-split",
+    "version": "1.0.0",
+    "title": "Content Split Section",
+    "category": "theme",
+    "icon": "columns",
+    "description": "Two-column split section with optional section header, services grid, background colour, and image sizing.",
+    "keywords": [
+        "split",
+        "section",
+        "adverto"
+    ],
+    "textdomain": "child-adverto",
+    "attributes": {
+        "sectionHeading": {
+            "type": "string",
+            "default": ""
+        },
+        "sectionDescription": {
+            "type": "string",
+            "default": ""
+        },
+        "showSectionHeader": {
+            "type": "boolean",
+            "default": false
+        },
+        "backgroundColor": {
+            "type": "string",
+            "default": ""
+        },
+        "title": {
+            "type": "string",
+            "default": "Why Choose Adverto?"
+        },
+        "description": {
+            "type": "string",
+            "default": "At Adverto, we fuse data, creativity, and technology to drive measurable growth."
+        },
+        "description2": {
+            "type": "string",
+            "default": ""
+        },
+        "description3": {
+            "type": "string",
+            "default": ""
+        },
+        "descriptionTag": {
+            "type": "string",
+            "default": "p"
+        },
+        "buttonText": {
+            "type": "string",
+            "default": "Learn More"
+        },
+        "buttonUrl": {
+            "type": "string",
+            "default": "#"
+        },
+        "showButton": {
+            "type": "boolean",
+            "default": false
+        },
+        "imageUrl": {
+            "type": "string",
+            "default": "/wp-content/uploads/2026/03/placeholder.webp"
+        },
+        "imageAlt": {
+            "type": "string",
+            "default": "Content Image"
+        },
+        "imageWidth": {
+            "type": "string",
+            "default": ""
+        },
+        "imageHeight": {
+            "type": "string",
+            "default": ""
+        },
+        "reverseLayout": {
+            "type": "boolean",
+            "default": false
+        },
+        "headingLevel": {
+            "type": "number",
+            "default": 2
+        },
+        "showContactCard": {
+            "type": "boolean",
+            "default": false
+        },
+        "contactAddress": {
+            "type": "string",
+            "default": "2419 Market Street, San Francisco, CA 94114"
+        },
+        "contactPhone": {
+            "type": "string",
+            "default": "+1 (415) 555-9823"
+        },
+        "contactEmail": {
+            "type": "string",
+            "default": "hello@advertoagency.com"
+        },
+        "showServices": {
+            "type": "boolean",
+            "default": false
+        },
+        "service1Icon": {
+            "type": "string",
+            "default": ""
+        },
+        "service1Title": {
+            "type": "string",
+            "default": "Social Media Ads"
+        },
+        "service1Description": {
+            "type": "string",
+            "default": "Build authentic connections and boost visibility across every platform."
+        },
+        "service2Icon": {
+            "type": "string",
+            "default": ""
+        },
+        "service2Title": {
+            "type": "string",
+            "default": "Brand Campaigns"
+        },
+        "service2Description": {
+            "type": "string",
+            "default": "Tell stories that inspire action and strengthen your brand presence."
+        },
+        "service3Icon": {
+            "type": "string",
+            "default": ""
+        },
+        "service3Title": {
+            "type": "string",
+            "default": "Google Ads"
+        },
+        "service3Description": {
+            "type": "string",
+            "default": "Capture high-intent customers right when they're searching."
+        },
+        "service4Icon": {
+            "type": "string",
+            "default": ""
+        },
+        "service4Title": {
+            "type": "string",
+            "default": "Analytics Optimization"
+        },
+        "service4Description": {
+            "type": "string",
+            "default": "Turn data into smarter strategies and measurable growth."
+        }
+    },
+    "supports": {
+        "html": false,
+        "align": [
+            "wide",
+            "full"
+        ]
+    },
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

@@ -1,0 +1,100 @@
+/* =========================================
+   celestra/hero-section Block Styles
+   ========================================= */
+
+.celestra-hero {
+    position: relative;
+    width: 100%;
+    min-height: 576px;
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    color: #111827;
+    margin: 0;
+}
+
+/* Subtle dark overlay to ensure text readability */
+.celestra-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.45);
+    z-index: 1;
+}
+
+.celestra-hero__content {
+    position: relative;
+    z-index: 2;
+    max-width: 1420px;
+    width: 100%;
+    padding: 0 40px;
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+
+.celestra-hero__text-wrapper {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* ── H1 Heading ─────────────────────────── */
+.celestra-hero__heading {
+    font-size: clamp(32px, 3.38vw, 48px);
+    font-weight: 700;
+    line-height: 1.05;
+    margin: 0;
+    color: #111827 !important;
+}
+
+/* ── H3 Description ─────────────────────── */
+.celestra-hero__description {
+    font-size: clamp(16px, 1.41vw, 20px);
+    font-weight: 400;
+    line-height: 1.4;
+    margin: 0;
+    max-width: 406px;
+    color: #111827 !important;
+}
+
+/* ── Button Row ─────────────────────────── */
+.celestra-hero__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+/* ── Responsive ────────────────────────── */
+@media (max-width: 781px) {
+    .celestra-hero {
+        min-height: 420px;
+        text-align: center;
+    }
+
+    .celestra-hero__content {
+        justify-content: center;
+        display: flex;
+    }
+
+    .celestra-hero__text-wrapper {
+        margin: 0 auto;
+        align-items: center;
+    }
+
+    .celestra-hero__description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .celestra-hero__buttons {
+        justify-content: center;
+    }
+}

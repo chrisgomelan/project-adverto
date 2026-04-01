@@ -1,0 +1,265 @@
+/* =========================================
+   adverto/our-approach Block Styles
+   ========================================= */
+
+.our-approach {
+    background-color: #FFFFFF;
+    overflow: hidden;
+}
+
+.our-approach__inner {
+    max-width: 1420px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.our-approach__header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.our-approach__main-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 0 12px 0;
+    color: #000000;
+}
+
+.our-approach__sub-title {
+    font-size: 24px;
+    font-weight: 400;
+    color: #333333;
+    margin: 0;
+}
+
+.our-approach__timeline {
+    position: relative;
+    max-width: 1420px;
+    margin: 0 auto;
+    padding: 20px 0;
+    width: 100%;
+}
+
+/* Central Line 
+   Layout: height 0 (of row, spans timeline), vertical.
+   Background & Border: #F23E37
+*/
+.our-approach__line {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 4px;
+    background: #F23E37;
+    border-left: 2px solid #F23E37;
+    /* As per spec "border-width: 4px" - simulating with width/border */
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.our-approach__items {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+/* Item Container - spans full width of timeline */
+.our-approach__item {
+    position: relative;
+    width: 100%;
+    display: flex;
+    z-index: 2;
+    min-height: 158px;
+}
+
+/* Right Side Configuration (Item 1, 3) */
+.our-approach__item--right {
+    justify-content: flex-end;
+
+}
+
+.our-approach__item--right .our-approach__box {
+    margin-left: 32px;
+    /* Visual spacing from axis */
+}
+
+/* Left Side Configuration (Item 2, 4) */
+.our-approach__item--left {
+    justify-content: flex-start
+}
+
+.our-approach__item--left .our-approach__box {
+    margin-right: 32px;
+    /* Visual spacing from axis */
+}
+
+/* Circle in the line 
+   Spec: width 20, height 19, border-width 2px (#FFFFFF), background #F23E37
+*/
+.our-approach__circle {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 20px;
+    height: 19px;
+    background: #F23E37;
+    border: 2px solid #FFFFFF;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0px 8px 8px 0px #0D0A2C14;
+    z-index: 5;
+}
+
+/* Approach Box
+   Layout: width 676, height 158, border-radius 10px, border 2px solid #F23E37
+*/
+.our-approach__box {
+    width: 676px;
+    max-width: 100%;
+    /* Important: prevents overflow overlapping the line */
+    height: 158px;
+    background: #FFFFFF;
+    border: 2px solid #F23E37;
+    border-radius: 10px;
+    box-shadow: 0px 4px 4px 0px #00000040;
+    padding: 16px 10px;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.our-approach__box-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+}
+
+.our-approach__icon {
+    flex-shrink: 0;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.our-approach__icon img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.our-approach__text {
+    flex: 1;
+}
+
+/* Title per approaches (h3) */
+.our-approach__item-title {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    color: #F23E37 !important;
+    margin: 0 0 4px 0 !important;
+    text-transform: none !important;
+}
+
+/* Description (h4)
+   Spec: font-family: Poppins; weight: 400; size: 18px; line-height: 100%; letter-spacing: 0%
+*/
+.our-approach__item-desc {
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+    font-size: 18px !important;
+    line-height: 120% !important;
+    /* Adjusted from 100% for readability, but kept tight */
+    letter-spacing: 0% !important;
+    color: #333333 !important;
+    margin: 0 !important;
+}
+
+/* Responsive */
+
+/* Medium Screens - start shrinking boxes slightly before stacking */
+@media (max-width: 1440px) {
+    .our-approach__box {
+        width: 45%;
+        height: auto;
+        min-height: 158px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .our-approach__item-title {
+        font-size: 18px !important;
+    }
+
+    .our-approach__item-desc {
+        font-size: 16px !important;
+    }
+
+    .our-approach__icon {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+/* Mobile Layout - Stack boxes and hide timeline elements */
+@media (max-width: 991px) {
+
+    .our-approach__line,
+    .our-approach__circle {
+        display: none !important;
+    }
+
+
+
+    .our-approach__item {
+        justify-content: center;
+        padding: 0;
+        margin-bottom: 30px;
+    }
+
+    .our-approach__item--left,
+    .our-approach__item--right {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .our-approach__item--left .our-approach__box,
+    .our-approach__item--right .our-approach__box {
+        margin: 0;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .our-approach__box-content {
+        padding: 10px 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .our-approach__main-title {
+        font-size: 28px;
+    }
+
+    .our-approach__sub-title {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .our-approach__box-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .our-approach__icon {
+        width: 60px;
+        height: 60px;
+    }
+}

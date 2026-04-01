@@ -1,0 +1,77 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "adverto/our-approach",
+    "version": "1.0.0",
+    "title": "Our Approach",
+    "category": "theme",
+    "icon": "performance",
+    "description": "Explains the approach with a vertical timeline layout.",
+    "attributes": {
+        "mainTitle": {
+            "type": "string",
+            "default": "Our Approach"
+        },
+        "subTitle": {
+            "type": "string",
+            "default": "Strategy. Execution. Optimization."
+        },
+        "item1Icon": {
+            "type": "string",
+            "default": "/wp-content/uploads/2026/03/data-driven.svg"
+        },
+        "item1Title": {
+            "type": "string",
+            "default": "Data-Driven Planning"
+        },
+        "item1Desc": {
+            "type": "string",
+            "default": "Every campaign begins with research, audience intelligence, and competitive insights."
+        },
+        "item2Icon": {
+            "type": "string",
+            "default": "/wp-content/uploads/2026/03/creative-converts.svg"
+        },
+        "item2Title": {
+            "type": "string",
+            "default": "Creative That Converts"
+        },
+        "item2Desc": {
+            "type": "string",
+            "default": "We design ad creatives built to capture attention and drive action."
+        },
+        "item3Icon": {
+            "type": "string",
+            "default": "/wp-content/uploads/2026/03/continuous-optimize.svg"
+        },
+        "item3Title": {
+            "type": "string",
+            "default": "Continuous Optimization"
+        },
+        "item3Desc": {
+            "type": "string",
+            "default": "Real-time monitoring and performance adjustments ensure your campaigns never stagnate."
+        },
+        "item4Icon": {
+            "type": "string",
+            "default": "/wp-content/uploads/2026/03/measurable-outcome.svg"
+        },
+        "item4Title": {
+            "type": "string",
+            "default": "Measurable Outcomes"
+        },
+        "item4Desc": {
+            "type": "string",
+            "default": "Clear KPIs, transparent reporting, and ROI-focused metrics."
+        }
+    },
+    "supports": {
+        "html": false,
+        "align": [
+            "wide",
+            "full"
+        ]
+    },
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

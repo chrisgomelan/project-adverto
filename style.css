@@ -1,0 +1,118 @@
+/*
+Theme Name: Adverto
+Theme URI: 
+Description: A child theme for Adverto — bold and modern with dark navy and vibrant violet.
+Author: Christian Gomelan
+Author URI: 
+Template: twentytwentyfive
+Version: 1.0.0
+*/
+
+/* Child theme styles */
+/* Global styles go here */
+
+/* ── Buttons ──────────────────────────────────────────── */
+.wp-block-button__link,
+.wp-element-button {
+    border-radius: 0 !important;
+    transition: opacity 0.3s ease-in-out !important;
+}
+
+/* Primary & Secondary — opacity-only hover (no colour swap) */
+.wp-block-button__link:hover,
+.wp-element-button:hover {
+    opacity: 0.8 !important;
+}
+
+/* Secondary button style — Dark fill */
+.wp-block-button.is-style-secondary .wp-block-button__link {
+    background-color: var(--wp--preset--color--dark, #111827);
+    color: var(--wp--preset--color--white, #FFFFFF);
+    border-color: var(--wp--preset--color--dark, #111827);
+}
+
+/* Countdown Timer Circles */
+.sl-flex-container {
+    display: flex !important;
+    justify-content: center !important;
+    gap: 30px !important;
+    flex-wrap: wrap !important;
+    margin-top: 50px !important;
+    margin-bottom: 50px !important;
+}
+
+.sl-unit {
+    width: 200px !important;
+    height: 200px !important;
+    background: #FFFFFF !important;
+    border-radius: 100px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    color: #020712 !important;
+    /* Dark navy for text against white circle */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+    transition: transform 0.3s ease !important;
+}
+
+.sl-unit:hover {
+    transform: translateY(-5px) !important;
+}
+
+.sl-unit h2 {
+    font-size: 64px !important;
+    line-height: 1 !important;
+    margin: 0 !important;
+    font-weight: 700 !important;
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.sl-unit h3 {
+    font-size: 16px !important;
+    margin: 5px 0 0 0 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 500 !important;
+}
+
+@media (max-width: 768px) {
+    .sl-unit {
+        width: 150px !important;
+        height: 150px !important;
+    }
+
+    .sl-unit h2 {
+        font-size: 48px !important;
+    }
+
+    .sl-flex-container {
+        gap: 15px !important;
+    }
+}
+
+/* ── Kill block-gap margin above footer ──────────────────
+   WordPress injects margin-block-start (via block-gap) on
+   every block in the wp-site-blocks flow. These rules
+   neutralise it for the wp:html wrapper that holds the footer.
+   ────────────────────────────────────────────────────────── */
+
+
+
+/* Safety Measure: Ensure the page background under blocks is dark, not white */
+html,
+body {
+
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Ensure the footer element itself has no stray margin */
+.adverto-footer,
+footer {
+    margin: 0 !important;
+    padding-top: 0 !important;
+    background-color: var(--wp--preset--color--dark);
+    /* Slightly darker or same as navy */
+}

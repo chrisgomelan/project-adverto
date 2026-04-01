@@ -1,0 +1,212 @@
+/* Adverto Header Styles */
+
+.animated-header {
+    background-color: #FAFAFA !important;
+    height: 100px !important;
+    width: 100% !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 9999 !important;
+    box-shadow: 0 1px 12px rgba(0, 0, 0, 0.06);
+}
+
+.header-container {
+    height: 100px !important;
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+/* Fix for potential repetition if WordPress wraps elements */
+.header-container>* {
+    margin: 0 !important;
+}
+
+/* Logo + Nav left group */
+.header-left {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 48px !important;
+}
+
+/* Logo */
+.header-logo img {
+    height: 48px !important;
+    width: auto !important;
+}
+
+/* Navigation */
+.header-nav .wp-block-navigation__container {
+    display: flex !important;
+    gap: 40px !important;
+    list-style: none !important;
+}
+
+/* Page list block — extra gap between nav items */
+.header-nav .wp-block-page-list {
+    display: flex !important;
+    gap: 60px !important;
+    align-items: center !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.header-nav .wp-block-page-list li {
+    margin: 0 !important;
+}
+
+.header-nav a {
+    font-size: clamp(13px, 1.06vw, 15px) !important;
+    color: #111827 !important;
+    text-decoration: none !important;
+}
+
+/* CTA */
+.header-cta .wp-block-button__link {
+    padding: 12px 24px !important;
+    text-decoration: none !important;
+}
+
+/* ── Burger / hamburger button ─────────────────────────── */
+.header-nav .wp-block-navigation__responsive-container-open,
+.header-nav .wp-block-navigation__responsive-container-close {
+    color: #111827 !important;
+}
+
+/* ── Overlay (mobile menu panel) ──────────────────────── */
+.header-nav .wp-block-navigation__responsive-container {
+    background-color: #FAFAFA !important;
+}
+
+.header-nav .wp-block-navigation__responsive-container .wp-block-navigation__container {
+    flex-direction: column !important;
+    gap: 24px !important;
+    align-items: flex-start !important;
+    padding: 24px !important;
+}
+
+.header-nav .wp-block-navigation__responsive-container a {
+    font-size: 16px !important;
+    color: #111827 !important;
+}
+
+/* ── Header Right Group ───────────────────────────────── */
+.header-right {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 24px !important;
+}
+
+/* Desktop: Logo, Nav, CTA sequence */
+.header-logo {
+    order: 1 !important;
+}
+
+.header-nav {
+    order: 2 !important;
+    flex: 1 !important;
+    /* Push CTA to the right on desktop if needed, or use gap */
+    margin-left: 48px !important;
+}
+
+.header-cta {
+    order: 3 !important;
+}
+
+/* Desktop defaults when overlayMenu="always" is used to trigger burger at 992px */
+@media (min-width: 992px) {
+
+    .header-nav .wp-block-navigation__responsive-container-open,
+    .header-nav .wp-block-navigation__responsive-container-close {
+        display: none !important;
+    }
+
+    .header-nav .wp-block-navigation__responsive-container {
+        display: block !important;
+        position: static !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        background: transparent !important;
+        width: auto !important;
+        height: auto !important;
+        padding: 0 !important;
+        transform: none !important;
+    }
+
+    .header-nav .wp-block-navigation__responsive-container .wp-block-navigation__container {
+        display: flex !important;
+        flex-direction: row !important;
+        gap: 40px !important;
+        align-items: center !important;
+        padding: 0 !important;
+    }
+}
+
+/* Navigation overrides for direct siblings */
+.header-nav .wp-block-navigation__container {
+    justify-content: flex-start !important;
+}
+
+/* ── Responsive breakpoint ─────────────────────────────── */
+@media (max-width: 991px) {
+    .header-nav {
+        margin-left: 0 !important;
+        flex: 0 !important;
+        order: 3 !important;
+    }
+
+    /* Ensure burger button is visible on tablet/mobile */
+    .header-nav .wp-block-navigation__responsive-container-open {
+        display: block !important;
+    }
+
+    /* Ensure overlay behaves as overlay on tablet/mobile */
+    .header-nav .wp-block-navigation__responsive-container.is-menu-open {
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    .header-logo {
+        order: 1 !important;
+        flex: 1 !important;
+        /* Push everything else to the right */
+    }
+
+    .header-cta {
+        order: 2 !important;
+        /* Keep button visible and in the middle/right */
+        display: block !important;
+    }
+
+    .header-cta .wp-block-button__link {
+        padding: 10px 16px !important;
+        /* Slightly smaller for mobile */
+        font-size: 14px !important;
+    }
+
+    .animated-header,
+    .header-container {
+        height: 70px !important;
+    }
+
+    .header-container {
+        padding: 0 20px !important;
+    }
+
+    .header-logo img {
+        height: 36px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-container {
+        padding: 0 16px !important;
+    }
+}

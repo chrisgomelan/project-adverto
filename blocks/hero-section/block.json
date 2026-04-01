@@ -1,0 +1,74 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "celestra/hero-section",
+    "version": "1.0.0",
+    "title": "Celestra Hero",
+    "category": "theme",
+    "icon": "cover-image",
+    "description": "Full-width hero with background image and text overlay.",
+    "keywords": [
+        "hero",
+        "banner",
+        "celestra"
+    ],
+    "textdomain": "child-celestra",
+    "attributes": {
+        "heading": {
+            "type": "string",
+            "default": "Advertise Smarter. Grow Faster."
+        },
+        "description": {
+            "type": "string",
+            "default": "Data-driven strategies that turn clicks into lasting results."
+        },
+        "primaryButtonText": {
+            "type": "string",
+            "default": "Get a Free Strategy"
+        },
+        "primaryButtonUrl": {
+            "type": "string",
+            "default": "#"
+        },
+        "secondaryButtonText": {
+            "type": "string",
+            "default": "See How It Works"
+        },
+        "secondaryButtonUrl": {
+            "type": "string",
+            "default": "#"
+        },
+        "imageUrl": {
+            "type": "string",
+            "default": "/wp-content/uploads/2026/03/hero.webp"
+        },
+        "imageAlt": {
+            "type": "string",
+            "default": "Advertising team reviewing data-driven marketing strategies"
+        },
+        "backgroundColor": {
+            "type": "string",
+            "default": "#111827"
+        },
+        "showPrimaryButton": {
+            "type": "boolean",
+            "default": true
+        },
+        "showSecondaryButton": {
+            "type": "boolean",
+            "default": true
+        }
+    },
+    "supports": {
+        "html": false,
+        "align": [
+            "full"
+        ],
+        "spacing": {
+            "margin": false,
+            "padding": false
+        }
+    },
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

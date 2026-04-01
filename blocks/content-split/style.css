@@ -1,0 +1,328 @@
+/* =========================================
+   adverto/content-split Block Styles
+   Auto-loaded by WordPress when block is on the page
+   ========================================= */
+
+.adverto-split-section {
+    width: 100%;
+    margin: 0;
+}
+
+/* ── Section Header (optional, above the split) ──────── */
+.adverto-split-section__header {
+    padding: 90px 30px 30px 30px !important;
+    text-align: center;
+    background: #F9FAFB !important;
+}
+
+.adverto-split-section__header-inner {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 30px;
+    box-sizing: border-box;
+}
+
+.adverto-split-section__section-heading {
+    margin: 0 0 16px;
+}
+
+.adverto-split-section__section-description {
+    margin: 0;
+    font-weight: 400;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 25px !important;
+}
+
+/* ── Split inner ──────────────────────────────────────── 
+   Centered layout to align the gap with the page axis (like the timeline)
+*/
+.adverto-split-section__inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Center content and image around the central axis */
+    gap: 64px;
+    /* Unified gap: 32px + 32px matching our-approach layout */
+    margin: 0 auto 100px auto;
+    max-width: 1420px;
+    padding: 60px 40px;
+    box-sizing: border-box;
+}
+
+/* Reverse layout */
+.adverto-split-section.is-reversed .adverto-split-section__inner {
+    flex-direction: row-reverse;
+}
+
+/* 50/50 columns removed - using fixed widths for axial alignment */
+.adverto-split-section__content {
+    width: 676px;
+    /* Matches the width requirement of the approach box */
+    max-width: 100%;
+}
+
+.adverto-split-section__image {
+    width: 700px;
+    max-width: 100%;
+}
+
+/* ── Image ──────────────────────────────────────────────── */
+.adverto-split-section__image img {
+    display: block;
+    width: 100%;
+    /* Spans the 700px parent */
+    height: 385px;
+    object-fit: cover;
+    box-shadow: 0 4px 24px rgba(7, 37, 103, 0.08);
+
+}
+
+/* ── Plain content (title / description / button) ─────── */
+.adverto-split-section__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.adverto-split-section__description.wp-block-paragraph {
+    margin-bottom: 0 !important;
+    line-height: 25px !important;
+}
+
+.adverto-split-section__content>* {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+.adverto-split-section__title {
+    margin-bottom: 0 !important;
+}
+
+/* ── Contact Card ─────────────────────────────────────── */
+.adverto-split-section__contact-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 563px;
+    min-height: 305px;
+    padding: 48px 40px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
+
+/* Address — Poppins 400, 20px, accent red */
+.adverto-split-section__contact-address {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(16px, 1.41vw, 20px);
+    font-weight: 400;
+    line-height: 1;
+    color: var(--wp--preset--color--accent-red, #F23E37);
+    margin: 0;
+}
+
+/* Phone — Poppins 300 (Light), 20px, accent red */
+.adverto-split-section__contact-phone {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(16px, 1.41vw, 20px);
+    font-weight: 300;
+    line-height: 1;
+    color: var(--wp--preset--color--accent-red, #F23E37);
+    margin: 0;
+}
+
+/* Email — Poppins 275 (ExtraLight), 20px, dark */
+.adverto-split-section__contact-email {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(16px, 1.41vw, 20px);
+    font-weight: 275;
+    line-height: 1;
+    color: var(--wp--preset--color--dark, #111827);
+    margin: 0;
+}
+
+
+/* ── Services — 2 separate rows ──────────────────────────
+   Each row: a flex container with 2 items side-by-side.
+   Row 1: items on the LEFT  (padding-right creates space on right)
+   Row 2: items on the RIGHT (padding-left creates space on left)
+   ────────────────────────────────────────────────────── */
+.adverto-split-section__services {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.adverto-split-section__services-row {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Row 1 — items sit left, space on right */
+.adverto-split-section__services-row--1 {
+    padding-right: 13%;
+}
+
+/* Row 2 — items sit right, space on left */
+.adverto-split-section__services-row--2 {
+    padding-left: 13%;
+}
+
+
+.adverto-split-section__service-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.adverto-split-section__service-icon {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+}
+
+.adverto-split-section__service-icon img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    display: block;
+    /* No border-radius — icons are already styled assets */
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.adverto-split-section__service-body {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.adverto-split-section__service-title {
+    font-size: clamp(13px, 1.06vw, 15px);
+    font-weight: 700;
+    margin: 0;
+    color: var(--wp--preset--color--accent-red, #F23E37);
+}
+
+.adverto-split-section__service-description {
+    font-size: clamp(13px, 1.06vw, 15px);
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 0;
+    color: var(--wp--preset--color--dark, #111827);
+}
+
+/* ── Responsive ──────────────────────────────────────── */
+
+/* ── Tablet (≤991px) ──────────────────────────────────── */
+@media (max-width: 991px) {
+    .adverto-split-section__inner {
+        gap: 40px;
+        padding: 50px 24px;
+    }
+
+    .adverto-split-section__header {
+        padding: 60px 24px 24px;
+    }
+
+    /* Slightly reduce service row offsets */
+    .adverto-split-section__services-row--1 {
+        padding-right: 0;
+    }
+
+    .adverto-split-section__services-row--2 {
+        padding-left: 0;
+    }
+
+    .adverto-split-section__content {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+/* ── Mobile (≤781px) ──────────────────────────────────── */
+@media (max-width: 781px) {
+    .adverto-split-section__header {
+        padding: 40px 20px 20px;
+    }
+
+    /* Stack image above content, both sides reversed too */
+    .adverto-split-section__inner,
+    .adverto-split-section.is-reversed .adverto-split-section__inner {
+        flex-direction: column !important;
+        gap: 32px;
+        padding: 40px 20px;
+    }
+
+    /* Full-width columns */
+    .adverto-split-section__content,
+    .adverto-split-section__image {
+        flex: 0 0 100%;
+        width: 100%;
+    }
+
+    /* Images: force fluid, override any inline width/height */
+    .adverto-split-section__image {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .adverto-split-section__image img {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        max-height: 340px;
+        object-fit: cover;
+    }
+
+    /* Contact card full-width */
+    .adverto-split-section__contact-card {
+        max-width: 100%;
+        min-height: auto;
+        padding: 32px 20px;
+    }
+
+    /* Services rows: remove stagger offsets, keep side-by-side */
+    .adverto-split-section__services-row--1,
+    .adverto-split-section__services-row--2 {
+        padding-right: 0;
+        padding-left: 0;
+    }
+
+    .adverto-split-section__services {
+        gap: 24px;
+    }
+
+    .adverto-split-section__services-row {
+        gap: 24px;
+    }
+}
+
+/* ── Small mobile (≤480px) ────────────────────────────── */
+@media (max-width: 480px) {
+    .adverto-split-section__inner {
+        padding: 32px 16px;
+    }
+
+    /* Service items stack vertically on very small screens */
+    .adverto-split-section__services-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .adverto-split-section__service-item {
+        gap: 12px;
+    }
+
+    .adverto-split-section__service-title,
+    .adverto-split-section__service-description {
+        font-size: 14px;
+    }
+}
